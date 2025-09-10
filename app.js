@@ -4,7 +4,9 @@ function sortear(){
     }
     
     let quantidade = pegaConteudo("quantidade");
-    console.log(quantidade);
+    let min = pegaConteudo("de");
+    let max = pegaConteudo("ate");
+
 }
 
 function reiniciar(){
