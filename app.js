@@ -43,5 +43,5 @@ function desativaBotao(){
 }
 
 function reiniciar(){
-
+    
 }
