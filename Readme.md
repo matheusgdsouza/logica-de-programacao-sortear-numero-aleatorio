@@ -1,1 +1,1 @@
-Esse projeto tem o objetivo de exercitar meus conhecimentos em Front-end, mais especificamente em JavaScript, HTML e CSS. Nesse projeto, desenvolvi um raciocínio para gerar uma lista de números aleatório com base nos valores passados pelo usuário.
+Este projeto tem como objetivo exercitar meus conhecimentos em front-end, mais especificamente em JavaScript, HTML e CSS. Nele, desenvolvi uma lógica para gerar uma lista de números aleatórios com base nos valores fornecidos pelo usuário.
