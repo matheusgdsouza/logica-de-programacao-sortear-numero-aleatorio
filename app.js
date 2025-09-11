@@ -9,6 +9,10 @@ function sortear(){
 
 }
 
+function gerarNumeroAleatorio(min, max){
+    return Math.random() * (max - min) + min;
+}
+
 function reiniciar(){
 
 }
