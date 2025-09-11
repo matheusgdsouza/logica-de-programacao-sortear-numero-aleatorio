@@ -22,10 +22,18 @@ function sortear(){
     let resultado = document.getElementById("mensagem_usuario");
     resultado.textContent = `Os números sorteados são: ${listaNumeroAleatorio.sort()}`;
 
+    ativaBotao();
+
 }
 
 function gerarNumeroAleatorio(min, max){
     return parseInt(Math.random() * (max - min) + min) + 1;
+}
+
+function ativaBotao(){
+    let botaoReiniciar = document.getElementById("btn-reiniciar");
+    botaoReiniciar.classList.remove("container__botao-desabilitado");
+    botaoReiniciar.classList.add("container__botao");
 }
 
 function reiniciar(){
