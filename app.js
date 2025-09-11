@@ -36,6 +36,12 @@ function ativaBotao(){
     botaoReiniciar.classList.add("container__botao");
 }
 
+function desativaBotao(){
+    let botaoReiniciar = document.getElementById("btn-reiniciar");
+    botaoReiniciar.classList.remove("container__botao");
+    botaoReiniciar.classList.add("container__botao-desabilitado");
+}
+
 function reiniciar(){
 
 }
