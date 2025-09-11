@@ -19,7 +19,8 @@ function sortear(){
         listaNumeroAleatorio.push(numero);
     }
 
-    console.log(listaNumeroAleatorio);
+    let resultado = document.getElementById("mensagem_usuario");
+    resultado.textContent = `Os números sorteados são: ${listaNumeroAleatorio.sort()}`;
 
 }
 
