@@ -51,5 +51,6 @@ function desativaBotao(){
 }
 
 function reiniciar(){
-    
+    document.getElementById("mensagem_usuario").textContent = "Números sorteados:  nenhum até agora";
+    desativaBotao();
 }
