@@ -24,6 +24,15 @@ function sortear(){
 
     ativaBotao();
 
+    if(quantidade >= max - min){
+        alert("Os valores disponibilizados não são compatíveis. Por favor, tente novamente.");
+        limpaCampo("quantidade");
+        limpaCampo("de");
+        limpaCampo("ate");
+
+        reiniciar();
+    }
+
     limpaCampo("quantidade");
     limpaCampo("de");
     limpaCampo("ate");
