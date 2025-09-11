@@ -24,10 +24,18 @@ function sortear(){
 
     ativaBotao();
 
+    limpaCampo("quantidade");
+    limpaCampo("de");
+    limpaCampo("ate");
+
 }
 
 function gerarNumeroAleatorio(min, max){
     return parseInt(Math.random() * (max - min) + min) + 1;
+}
+
+function limpaCampo(id){
+    return document.getElementById(id).value = "";
 }
 
 function ativaBotao(){
