@@ -7,10 +7,24 @@ function sortear(){
     let min = pegaConteudo("de");
     let max = pegaConteudo("ate");
 
+    let listaNumeroAleatorio = [];
+    let numero;
+
+    while(listaNumeroAleatorio.length < quantidade){
+        numero = gerarNumeroAleatorio(min,max);
+        while(listaNumeroAleatorio.includes(numero)){
+            numero = gerarNumeroAleatorio(min,max);
+        }
+
+        listaNumeroAleatorio.push(numero);
+    }
+
+    console.log(listaNumeroAleatorio);
+
 }
 
 function gerarNumeroAleatorio(min, max){
-    return Math.random() * (max - min) + min;
+    return parseInt(Math.random() * (max - min) + min) + 1;
 }
 
 function reiniciar(){
